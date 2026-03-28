@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WanderLust | Explore the World</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Loading Animation -->
+    <div class="loader-container" id="loader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Scroll to Top Button -->
+    <a href="#home" class="back-to-top" id="backToTop">
+        <i class="fa-solid fa-arrow-up"></i>
+    </a>
+
+    <!-- Navbar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-plane-departure"></i> Wander<span>Lust</span>
+            </a>
+            <div class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#destinations">Destinations</a>
+                <a href="#packages">Packages</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero section">
+        <div class="hero-content reveal">
+            <h1>Explore the World With Us</h1>
+            <p>Discover breathtaking destinations, exclusive packages, and unforgettable experiences tailored just for you.</p>
+            <a href="#destinations" class="btn btn-primary">Book Now <i class="fa-solid fa-arrow-right"></i></a>
+        </div>
+    </header>
+
+    <!-- Destinations Section -->
+    <section id="destinations" class="destinations section">
+        <div class="container reveal">
+            <div class="section-title">
+                <h2>Popular Destinations</h2>
+                <p>Top locations recommended by our travel experts</p>
+            </div>
+            <div class="grid">
+                <!-- Card 1 -->
+                <div class="card destination-card">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80');"></div>
+                    <div class="card-content">
+                        <h3>Bali, Indonesia</h3>
+                        <p>Tropical beaches, volcano hikes, and ancient temples.</p>
+                        <a href="#contact" class="link-btn">Explore <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="card destination-card">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?auto=format&fit=crop&w=800&q=80');"></div>
+                    <div class="card-content">
+                        <h3>Paris, France</h3>
+                        <p>The city of love, iconic Eiffel Tower, and fine cuisine.</p>
+                        <a href="#contact" class="link-btn">Explore <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="card destination-card">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=800&q=80');"></div>
+                    <div class="card-content">
+                        <h3>Male, Maldives</h3>
+                        <p>Crystal clear waters, luxury resorts, and marine life.</p>
+                        <a href="#contact" class="link-btn">Explore <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="card destination-card">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80');"></div>
+                    <div class="card-content">
+                        <h3>Dubai, UAE</h3>
+                        <p>Modern architecture, luxury shopping, and desert safaris.</p>
+                        <a href="#contact" class="link-btn">Explore <i class="fa-solid fa-chevron-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Packages Section -->
+    <section id="packages" class="packages section bg-light">
+        <div class="container reveal">
+            <div class="section-title">
+                <h2>Our Travel Packages</h2>
+                <p>Choose the perfect getaway that suits your style and budget</p>
+            </div>
+            <div class="grid">
+                <!-- Package 1 -->
+                <div class="card package-card">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=800&q=80');"></div>
+                    <div class="card-content">
+                        <div class="price">
+                            <h4>$899</h4>
+                            <span>/ person</span>
+                        </div>
+                        <h3>European Charm</h3>
+                        <ul class="features">
+                            <li><i class="fa-regular fa-clock"></i> 7 Days, 6 Nights</li>
+                            <li><i class="fa-solid fa-bed"></i> 4 Star Hotel</li>
+                            <li><i class="fa-solid fa-utensils"></i> Breakfast Included</li>
+                        </ul>
+                        <button class="btn btn-outline w-100">View Details</button>
+                    </div>
+                </div>
+                <!-- Package 2 (Best Offer) -->
+                <div class="card package-card best-offer">
+                    <div class="badge">Best Offer</div>
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=80');"></div>
+                    <div class="card-content">
+                        <div class="price">
+                            <h4>$1,299</h4>
+                            <span>/ person</span>
+                        </div>
+                        <h3>Tropical Paradise</h3>
+                        <ul class="features">
+                            <li><i class="fa-regular fa-clock"></i> 10 Days, 9 Nights</li>
+                            <li><i class="fa-solid fa-bed"></i> 5 Star Resort</li>
+                            <li><i class="fa-solid fa-plane"></i> Flights Included</li>
+                        </ul>
+                        <button class="btn btn-primary w-100">Book Now</button>
+                    </div>
+                </div>
+                <!-- Package 3 -->
+                <div class="card package-card">
+                    <div class="card-img" style="background-image: url('https://images.unsplash.com/photo-1548013146-72479768bada?auto=format&fit=crop&w=800&q=80');"></div>
+                    <div class="card-content">
+                        <div class="price">
+                            <h4>$699</h4>
+                            <span>/ person</span>
+                        </div>
+                        <h3>Asian Adventure</h3>
+                        <ul class="features">
+                            <li><i class="fa-regular fa-clock"></i> 5 Days, 4 Nights</li>
+                            <li><i class="fa-solid fa-bed"></i> 3 Star Hotel</li>
+                            <li><i class="fa-solid fa-camera"></i> Guided Tours</li>
+                        </ul>
+                        <button class="btn btn-outline w-100">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking CTA Banner -->
+    <section class="booking-cta section">
+        <div class="cta-overlay reveal">
+            <h2>Plan Your Dream Trip Today</h2>
+            <p>Our travel experts are ready to curate the perfect experience for you. Let's make memories that last a lifetime.</p>
+            <a href="#contact" class="btn btn-primary">Get Started Now</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+        <div class="container reveal">
+            <div class="about-grid">
+                <div class="about-text">
+                    <div class="section-title" style="text-align: left;">
+                        <h2>About WanderLust</h2>
+                        <p>We are a premium travel agency dedicated to making your vacation dreams a reality.</p>
+                    </div>
+                    <p>With over 10 years of experience, we specialize in curating bespoke travel packages that cater to your unique desires. Whether it's a romantic honeymoon, a thrilling adventure, or a serene retreat, our team handles all the details so you can focus on enjoying the journey.</p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h3>15k+</h3>
+                            <p>Happy Clients</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>120+</h3>
+                            <p>Destinations</p>
+                        </div>
+                        <div class="stat-item">
+                            <h3>10+</h3>
+                            <p>Years Experince</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=800&q=80" alt="Travelers">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials section bg-light">
+        <div class="container reveal">
+            <div class="section-title">
+                <h2>What Our Clients Say</h2>
+                <p>Don't just take our word for it—read their experiences</p>
+            </div>
+            
+            <div class="testimonial-slider">
+                <div class="slider-wrapper">
+                    <!-- Review 1 -->
+                    <div class="slide">
+                        <i class="fa-solid fa-quote-left quote-icon"></i>
+                        <p class="review-text">"WanderLust planned our honeymoon to the Maldives perfectly. Every detail was taken care of, and the resort was spectacular. Highly recommend!"</p>
+                        <div class="client">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&w=150&q=80" alt="Client">
+                            <div class="client-info">
+                                <h4>Sarah Jenkins</h4>
+                                <span>Travelled to Maldives</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Review 2 -->
+                    <div class="slide">
+                        <i class="fa-solid fa-quote-left quote-icon"></i>
+                        <p class="review-text">"Our European tour was incredible. The package they offered was unbeatable in price and quality. The guided tours were extremely informative."</p>
+                        <div class="client">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=150&q=80" alt="Client">
+                            <div class="client-info">
+                                <h4>Michael Brown</h4>
+                                <span>Travelled to Europe</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Review 3 -->
+                    <div class="slide">
+                        <i class="fa-solid fa-quote-left quote-icon"></i>
+                        <p class="review-text">"I always use WanderLust for my business and personal trips. Their customer support is top-notch and they always find the best deals."</p>
+                        <div class="client">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80" alt="Client">
+                            <div class="client-info">
+                                <h4>Emily Chen</h4>
+                                <span>Frequent Traveler</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Slider Controls -->
+                <div class="slider-controls">
+                    <button class="dot active" data-index="0"></button>
+                    <button class="dot" data-index="1"></button>
+                    <button class="dot" data-index="2"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+        <div class="container reveal">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Get In Touch</h2>
+                    <p>Ready for your next adventure? Drop us a message and we'll get back to you shortly.</p>
+                    
+                    <div class="info-item">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Haldwani, Nainital, Uttarakhand 263139</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fa-solid fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>joshiaakashhld@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <i class="fa-solid fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 9045685738</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form id="bookingForm" onsubmit="return false">
+                        <div id="form-message" class="hidden"></div>
+                        <div class="input-group">
+                            <input type="text" id="name" placeholder="Your Full Name">
+                            <small class="error-msg">Name is required</small>
+                        </div>
+                        <div class="input-group">
+                            <input type="email" id="email" placeholder="Your Email Address">
+                            <small class="error-msg">Valid email is required</small>
+                        </div>
+                        <div class="input-group">
+                            <select id="topic">
+                                <option value="" disabled selected>Subject / Topic</option>
+                                <option value="booking">New Booking</option>
+                                <option value="inquiry">General Inquiry</option>
+                                <option value="support">Customer Support</option>
+                            </select>
+                            <small class="error-msg">Please select a subject</small>
+                        </div>
+                        <div class="input-group">
+                            <textarea id="message" rows="4" placeholder="Your Message"></textarea>
+                            <small class="error-msg">Message cannot be empty</small>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Send Message <i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <a href="#home" class="logo">
+                        <i class="fa-solid fa-plane-departure"></i> Wander<span>Lust</span>
+                    </a>
+                    <p class="footer-desc">Your ultimate partner for memorable travels. We map the world, you conquer it.</p>
+                    <div class="socials">
+                        <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#destinations">Destinations</a></li>
+                        <li><a href="#packages">Packages</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Travel Blog</a></li>
+                        <li><a href="#">FAQ</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Newsletter</h4>
+                    <p>Subscribe to receive news & updates.</p>
+                    <form class="newsletter">
+                        <input type="email" placeholder="Your email.." required>
+                        <button type="submit"><i class="fa-solid fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 WanderLust Travel Agency. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
